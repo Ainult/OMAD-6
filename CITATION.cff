@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite the accompanying article.
+type: dataset
+title: 'OMAD-6: Offshore Mariculture Facility Detection and Instance Segmentation'
+url: https://github.com/Ainult/OMAD-6
+authors:
+- family-names: Mo
+  given-names: Zewen
+- family-names: Liang
+  given-names: Yinyu
+- family-names: Chen
+  given-names: Yulin
+- family-names: Shen
+  given-names: Yanyun
+- family-names: Xu
+  given-names: Minduan
+- family-names: Wang
+  given-names: Zhipan
+- family-names: Zhang
+  given-names: Qingling
+preferred-citation:
+  type: article
+  title: 'OMAD-6: Advancing Offshore Mariculture Monitoring with a Comprehensive Six-Type Dataset and Performance Benchmark'
+  authors:
+  - family-names: Mo
+    given-names: Zewen
+  - family-names: Liang
+    given-names: Yinyu
+  - family-names: Chen
+    given-names: Yulin
+  - family-names: Shen
+    given-names: Yanyun
+  - family-names: Xu
+    given-names: Minduan
+  - family-names: Wang
+    given-names: Zhipan
+  - family-names: Zhang
+    given-names: Qingling
+  journal: Remote Sensing
+  year: 2024
+  month: 12
+  volume: 16
+  issue: 23
+  start: 4522
+  doi: 10.3390/rs16234522
